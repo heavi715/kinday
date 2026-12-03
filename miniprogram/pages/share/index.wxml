@@ -1,0 +1,15 @@
+<view class="page">
+  <view class="kicker">宜夸日记</view><view class="title">一点好意，<view>与你分享。</view></view>
+  <view wx:if="{{status}}" class="status">{{status}}</view>
+  <view wx:if="{{!loaded}}" class="empty">正在打开记录…</view>
+  <button wx:if="{{!post && loaded}}" class="secondary" bindtap="load" disabled="{{loading}}">重新查看</button>
+  <view wx:if="{{post}}" class="card">
+    <view class="meta">{{post.date}}<text wx:if="{{post.isOwner}}"> · 我的分享</text></view>
+    <view class="body">{{post.body}}</view><view class="divider meta">{{post.blessingCount}} 份祝福</view>
+    <view wx:if="{{!post.isOwner}}" class="actions blessings">
+      <button wx:for="{{blessings}}" wx:key="*this" class="pill {{post.ownBlessing === item ? 'selected' : ''}}" data-type="{{item}}" bindtap="bless" disabled="{{busy || loading}}">{{item}}</button>
+    </view>
+    <view class="actions"><button open-type="share" class="secondary" disabled="{{loading}}">分享这份好意</button><button wx:if="{{!post.isOwner && !reported}}" class="secondary" bindtap="report" disabled="{{busy || loading}}">举报</button></view>
+  </view>
+  <button class="primary return" bindtap="home">回到我的宜夸日历</button>
+</view>

@@ -1,0 +1,4 @@
+{ "desc": "仅允许搜索公开广场，私密日记与分享链接不参与索引。", "rules": [
+  { "action": "allow", "page": "pages/square/index" },
+  { "action": "disallow", "page": "*" }
+] }

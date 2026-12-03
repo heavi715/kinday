@@ -1,0 +1,5 @@
+<view class="page"><view class="kicker">愿力 · 一句好话的来处</view><view class="title">祝福广场</view><view class="muted">读一段上班日常，给素未谋面的人一点好意。</view>
+  <view wx:if="{{status}}" class="status">{{status}}</view><button wx:if="{{status}}" class="secondary" bindtap="load" disabled="{{loading}}">重试</button><view wx:if="{{loading && !loaded}}" class="empty">正在打开广场…</view><view wx:if="{{loaded && !posts.length}}" class="empty">还没有公开记录。愿下一份好意，从这里开始。</view>
+  <view wx:for="{{posts}}" wx:key="token" class="card"><view class="row meta"><text>{{item.date}}</text><text wx:if="{{item.isOwner}}">我的分享</text></view><view class="body">{{item.body}}</view><view class="row divider"><text class="meta">{{item.blessingCount}} 份祝福</text><button class="secondary small" data-token="{{item.token}}" bindtap="open">读一读，送祝福 ↗</button></view></view>
+  <view class="footer">愿我们都被温柔以待。</view>
+</view>

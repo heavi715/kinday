@@ -1,0 +1,24 @@
+version: '2.1'
+
+services:
+  web:
+    build: .
+    image: kinday:local
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      KINDAY_DB_PATH: /app/.data/kinday.sqlite
+    ports:
+      - '127.0.0.1:3000:3000'
+    volumes:
+      - kinday-data:/app/.data
+    logging:
+      driver: json-file
+      options:
+        max-size: '10m'
+        max-file: '3'
+
+volumes:
+  kinday-data:

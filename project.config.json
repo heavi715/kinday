@@ -1,0 +1,13 @@
+{
+  "description": "Kinday 宜夸 · 原生微信小程序",
+  "miniprogramRoot": "miniprogram/",
+  "compileType": "miniprogram",
+  "appid": "touristappid",
+  "projectname": "kinday",
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "urlCheck": true,
+    "postcss": true
+  }
+}

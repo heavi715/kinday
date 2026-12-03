@@ -1,0 +1,11 @@
+<view class="page"><view class="kicker">日子有迹可循</view><view class="title">我的日历</view><view class="muted">一张签，一段话，留住认真生活的自己。</view>
+  <view wx:if="{{status}}" class="status">{{status}}</view>
+  <view wx:if="{{month}}" class="card">
+    <view class="row"><button class="secondary small" bindtap="previous" disabled="{{loading || selecting}}" aria-label="上个月">←</button><text class="month-title">{{monthLabel}}</text><button class="secondary small" bindtap="next" disabled="{{loading || selecting || !canNext}}" aria-label="下个月">→</button></view>
+    <view class="calendar"><text wx:for="{{weeks}}" wx:key="*this" class="weekday">{{item}}</text><block wx:for="{{days}}" wx:key="key"><view wx:if="{{item.blank}}"/><button wx:else class="day {{item.marked ? 'marked' : ''}} {{item.selected ? 'active' : ''}}" data-date="{{item.date}}" bindtap="select" disabled="{{item.future || selecting || loading}}">{{item.number}}<view wx:if="{{item.marked}}" class="dot"/></button></block></view>
+    <view class="legend muted">● 标记的日子里有签文或日记</view>
+  </view>
+  <view wx:if="{{loading || selecting}}" class="empty">正在翻开日历…</view><button wx:if="{{status}}" class="secondary" bindtap="load" disabled="{{loading}}">重试</button>
+  <view wx:if="{{selected}}" class="card"><view class="meta">{{selected.date}}</view><view wx:if="{{selected.draw}}" class="section"><kinday-sign draw="{{selected.draw}}"/></view><view wx:if="{{selected.pending}}" class="muted">签文仍在准备，稍后再点这一天查看。</view><view wx:if="{{selected.note}}" class="divider"><view class="meta">心情 · {{selected.note.mood}}</view><view class="body">{{selected.note.body}}</view><button class="secondary" bindtap="shareRecord">管理这一天的分享</button></view><view wx:if="{{!selected.draw && !selected.note && !selected.pending}}" class="empty">这一天还没有签文或日记。</view></view>
+  <view class="footer">一点好意，日积月累。</view>
+</view>

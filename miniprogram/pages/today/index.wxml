@@ -1,0 +1,28 @@
+<view class="page">
+  <view class="brand"><text class="brand-name">宜夸</text><text class="brand-en">KINDAY</text></view>
+  <view class="kicker">✦ 每日夸夸日历</view><view class="title">今天，<view>听句好话。</view></view>
+  <view class="muted">工作已经够费劲了。抽一签，给今天留一点好意。</view>
+  <view wx:if="{{status}}" class="status" role="status">{{status}}</view>
+  <view wx:if="{{loading && !day}}" class="empty">正在翻开日历…</view>
+  <button wx:if="{{status && !day}}" class="primary" bindtap="load" loading="{{loading}}" disabled="{{loading}}">重试</button>
+  <block wx:if="{{day}}">
+    <text class="date">{{dateLabel}}</text>
+    <picker range="{{zodiacOptions}}" value="{{zodiacIndex}}" disabled="{{busy || savingProfile}}" bindchange="changeZodiac"><view class="picker">我的星座 · {{zodiacOptions[zodiacIndex]}} <text>⌄</text></view></picker>
+    <view wx:if="{{day.draw}}" class="muted">星座修改从下一次新签开始生效</view>
+    <view class="machine">
+      <view class="machine-label"><text>KINDAY PRESS</text><text>✦</text></view>
+      <view class="slot"><view wx:if="{{day.draw}}" class="ticket ticket-motion"><kinday-sign draw="{{day.draw}}"/></view>
+        <button wx:else class="ticket pull" disabled="{{busy || savingProfile}}" bindtap="draw"><text>今日签</text><text class="stamp">宜</text><text class="pull-caption">{{busy ? '正在揭签…' : '轻点，接住一点好意 ↓'}}</text></button>
+      </view>
+      <button wx:if="{{!day.draw}}" class="accent draw-button" bindtap="draw" disabled="{{busy || savingProfile}}" loading="{{busy}}">抽一张今日签 ↓</button>
+    </view>
+    <view class="section"><view class="kicker">日记</view><view class="heading">给今天记一笔</view><view class="muted">开心的、烦心的，都可以写。记录仅自己可见。</view>
+      <view class="actions"><button wx:for="{{moods}}" wx:key="*this" class="small pill {{mood === item ? 'selected' : ''}}" data-mood="{{item}}" bindtap="chooseMood">{{item}}</button></view>
+      <textarea class="input" value="{{body}}" bindinput="editBody" maxlength="2000" placeholder="今天，有什么想记下来的？" auto-height="{{false}}"/>
+      <view class="row"><text class="muted">{{body.length}} / 2000</text><text wx:if="{{dirty}}" class="muted">草稿尚未保存</text></view>
+      <view class="actions"><button class="primary" bindtap="save" disabled="{{busy || !body || staleDraft}}" loading="{{busy}}">保存记录</button><button wx:if="{{day.note}}" class="secondary" bindtap="shareRecord">管理分享</button></view>
+      <view wx:if="{{staleDraft}}" class="actions"><button class="secondary" bindtap="copyDraft">复制草稿</button><button class="secondary" bindtap="resetDraft">开始今天的记录</button></view>
+    </view>
+  </block>
+  <view class="footer">宜夸 · A little kindness, every day.</view>
+</view>

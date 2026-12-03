@@ -1,0 +1,29 @@
+{
+  "pages": [
+    "pages/today/index",
+    "pages/history/index",
+    "pages/square/index",
+    "pages/share/index",
+    "pages/publication/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "宜夸 KINDAY",
+    "navigationBarBackgroundColor": "#f5f2e8",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f5f2e8",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#5d6252",
+    "selectedColor": "#253f32",
+    "backgroundColor": "#f5f2e8",
+    "borderStyle": "black",
+    "list": [
+      { "pagePath": "pages/today/index", "text": "今日" },
+      { "pagePath": "pages/history/index", "text": "我的日历" },
+      { "pagePath": "pages/square/index", "text": "祝福广场" }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

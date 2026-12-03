@@ -1,0 +1,18 @@
+<view class="page">
+  <view class="kicker">自愿分享 · {{date}}</view><view class="title">让好意，<view>有个回声。</view></view>
+  <view wx:if="{{status}}" class="status">{{status}}</view>
+  <view wx:if="{{loading}}" class="empty">正在查看分享状态…</view>
+  <view wx:if="{{post && !loading}}" class="card">
+    <view class="meta">{{post.visibility === 'square' ? '已发布到广场' : '仅通过链接可见'}} · {{post.blessingCount}} 份祝福</view>
+    <view class="body">{{post.body}}</view><view class="muted">修改私密日记不会更新这份公开快照。需要修改正文或公开范围时，请先撤回，再重新预览发布。</view>
+    <view class="actions"><button class="primary" open-type="share" disabled="{{busy}}">转发给朋友</button><button class="secondary" bindtap="open">查看分享页</button><button class="secondary" bindtap="copy">复制 H5 链接</button><button class="secondary" bindtap="revoke" disabled="{{busy}}">撤回分享</button></view>
+  </view>
+  <view wx:elif="{{preview && !loading}}" class="card">
+    <view class="heading">分享预览</view><view class="body">{{preview.body}}</view>
+    <radio-group bindchange="choose"><label class="option"><radio value="link_only" checked="{{visibility === 'link_only'}}" disabled="{{busy}}"/>仅通过链接</label><label class="option"><radio value="square" checked="{{visibility === 'square'}}" disabled="{{busy}}"/>同时发布到广场</label></radio-group>
+    <view class="muted">{{visibility === 'square' ? '广场访客和获得分享的人都能看到。' : '任何获得分享的人都能看到。'}}只公开以上日期和正文。</view>
+    <view class="actions"><button class="primary" bindtap="publish" disabled="{{busy}}">{{busy ? '正在发布…' : '确认发布'}}</button><button class="secondary" bindtap="cancel" disabled="{{busy}}">取消</button></view>
+  </view>
+  <view wx:elif="{{loaded && !loading}}" class="card"><view class="muted">日记默认私密。预览将展示前 1000 个字符，确认后才会公开。</view><button class="primary" bindtap="preview" disabled="{{busy}}">预览分享</button></view>
+  <button wx:if="{{!loaded && !loading && date}}" class="secondary" bindtap="load">重试</button>
+</view>

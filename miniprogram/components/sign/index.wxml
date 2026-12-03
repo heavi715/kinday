@@ -1,0 +1,9 @@
+<view wx:if="{{draw}}" class="sign">
+  <view class="title">{{draw.title}}</view>
+  <view class="rule"><text class="seal">宜</text><text>{{draw.suitable}}</text></view>
+  <view class="rule"><text class="seal">忌</text><text>{{draw.avoid}}</text></view>
+  <view class="caption">大实话夸夸</view>
+  <view class="praise">{{draw.praise}}</view>
+  <view class="action"><text class="bold">试一试 </text>{{draw.action}}</view>
+  <view class="basis">{{draw.basis}}<text wx:if="{{draw.source === 'ai'}}"> 夸夸由 AI 润色。</text></view>
+</view>
