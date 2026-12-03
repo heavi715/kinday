@@ -1,0 +1,129 @@
+.gitignore
+  s_3c27b3f31c695d::t_71c111af7db1e9 1-7
+app/admin/reports/page.tsx
+  s_3c27b3f31c695d::t_20eb9b19be04a6 1-154
+app/admin/reports/style.module.css
+  s_3c27b3f31c695d::t_bdc909685a2674 1-92
+app/api/v1/[...path]/route.ts
+  s_0b603c266994d9::t_90ab42c34fd053 1-266
+app/layout.tsx
+  s_3c27b3f31c695d::t_c54d11e6b9022b 1-8
+app/page.tsx
+  s_0b603c266994d9::t_521cbc9560350f 1-226
+app/publication-ui.tsx
+  s_0b603c266994d9::t_f17792271804c4 1-280
+app/share/[token]/page.tsx
+  s_3c27b3f31c695d::t_88441a01f351d7 1-12
+app/style.css
+  s_3c27b3f31c695d::t_7768a8da8fb76d 1-44
+docs/PRD.md
+  s_0b603c266994d9::t_ad35015a3bc3d6 1-223
+docs/TECHNICAL_DESIGN.md
+  s_0b603c266994d9::t_e9c7a2f73d27c8 1-392
+lib/ai.ts
+  s_3c27b3f31c695d::t_b0283a36e4aad1 1-39
+lib/content.ts
+  s_3c27b3f31c695d::t_d17dd0aea46113 1-112
+lib/date.ts
+  s_3c27b3f31c695d::t_a735d706edc08b 1-8
+lib/miniprogram.ts
+  s_0b603c266994d9::t_6ee8766a774acc 1-34
+lib/publication-contract.ts
+  s_3c27b3f31c695d::t_f40dc803babe66 1-16
+lib/report-contract.ts
+  s_3c27b3f31c695d::t_59b18afcb3ecf5 1-11
+lib/rules.ts
+  s_3c27b3f31c695d::t_7adbf796a3b5f3 1-38
+lib/store.ts
+  s_0b603c266994d9::t_94ffe921bb5312 1-431
+lib/wechat-state.ts
+  s_0b603c266994d9::t_e2848adf7922cb 1-38
+miniprogram/app.js
+  s_0b603c266994d9::t_1d79d9eff3ed2a 1
+miniprogram/app.json
+  s_0b603c266994d9::t_8c75f9b3b5cdbb 1-29
+miniprogram/app.wxss
+  s_0b603c266994d9::t_039f322a60afde 1
+miniprogram/components/sign/index.js
+  s_0b603c266994d9::t_af9d475215faef 1
+miniprogram/components/sign/index.json
+  s_0b603c266994d9::t_e124f1f2ed5a61 1
+miniprogram/components/sign/index.wxml
+  s_0b603c266994d9::t_adbd671acd7e98 1-9
+miniprogram/components/sign/index.wxss
+  s_0b603c266994d9::t_d0871f8837ed81 1
+miniprogram/config.js
+  s_0b603c266994d9::t_276c1a2531f6c5 1-3
+miniprogram/package.json
+  s_0b603c266994d9::t_66c58f7ab7b077 1-4
+miniprogram/pages/history/index.js
+  s_0b603c266994d9::t_811b0c997b3d17 1-58
+miniprogram/pages/history/index.json
+  s_0b603c266994d9::t_f49c864e9fb038 1
+miniprogram/pages/history/index.wxml
+  s_0b603c266994d9::t_7c957f367c08e5 1-11
+miniprogram/pages/history/index.wxss
+  s_0b603c266994d9::t_6ac03f69e0b07d 1
+miniprogram/pages/square/index.js
+  s_0b603c266994d9::t_b375ea87094f50 1-18
+miniprogram/pages/square/index.json
+  s_0b603c266994d9::t_be249e9b270dc6 1
+miniprogram/pages/square/index.wxml
+  s_0b603c266994d9::t_bde30b8303f8aa 1-5
+miniprogram/pages/today/index.js
+  s_0b603c266994d9::t_ca8f3f467d1fc1 1-78
+miniprogram/pages/today/index.json
+  s_0b603c266994d9::t_b40a8e3db7827e 1
+miniprogram/pages/today/index.wxml
+  s_0b603c266994d9::t_0c69c8b2fc9e7e 1-28
+miniprogram/pages/today/index.wxss
+  s_0b603c266994d9::t_4a4522a0dfdb79 1
+miniprogram/sitemap.json
+  s_0b603c266994d9::t_57b6fdd13632af 1-4
+package-lock.json
+  s_3c27b3f31c695d::t_0b9b04e765ff2f 1-1079
+package.json
+  s_3c27b3f31c695d::t_2c33f45e68da1b 1-28
+project.config.json
+  s_0b603c266994d9::t_660c23f411050f 1-13
+scripts/worker.ts
+  s_3c27b3f31c695d::t_7c9977b5cea14a 1-24
+tests/miniprogram.test.mjs
+  s_0b603c266994d9::t_850f34fc7d8295 1-46
+tests/publication.test.mjs
+  s_3c27b3f31c695d::t_d48bda325b053e 1-111
+tests/rules.test.mjs
+  s_3c27b3f31c695d::t_ec0dccb8cbe1cd 1-41
+tests/store.test.mjs
+  s_3c27b3f31c695d::t_310b3206643b68 1-78
+tests/wechat-routes.test.mjs
+  s_0b603c266994d9::t_ec27bf845409a6 1-100
+tests/wechat-store.test.mjs
+  s_0b603c266994d9::t_9792a2be24a9d9 1-76
+tsconfig.json
+  s_3c27b3f31c695d::t_6644e08e158ed3 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c84f417026d980cd3887cdf7ae89e9d5b4cd6012",
+  "prompts": {},
+  "sessions": {
+    "s_0b603c266994d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23a66-9a87-7613-b3df-6c800a66e01d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "heavi <lihw@knowbox.cn>"
+    },
+    "s_3c27b3f31c695d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235d6-c16f-7720-9af9-d688e3ce2890",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "heavi <lihw@knowbox.cn>"
+    }
+  }
+}
